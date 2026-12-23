@@ -15,5 +15,10 @@
 
 ## Some View of `FP`
 I like `Functional Programming Language`. e.g. `Haskell`, `OCaml`, `SML`.  
-Good Theory both of `Haskell` & `OCaml`.  
-`Haskell` 's tool-chain is **SUCK**. even have `ghcup` now.
+`Haskell` & `OCaml` both have **Good Theory** behind them.  
+`Haskell` 's toolchain is **SUCK**. even now with `ghcup`.
+
+## Editors
+`Helix` and `Kakoune` r `AWESOME`.  
+~Emacs~ & ~Neovim` r **SUCK**.  
+if u've used either ~Emacs~ or ~Neovim~, then u must know what i'm talking about.
