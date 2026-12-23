@@ -20,5 +20,5 @@ I like `Functional Programming Language`. e.g. `Haskell`, `OCaml`, `SML`.
 
 ## Editors
 `Helix` and `Kakoune` r `AWESOME`.  
-~Emacs~ & ~Neovim` r **SUCK**.  
+~Emacs~ & ~Neovim~ r **SUCK**.  
 if u've ever used either ~Emacs~ or ~Neovim~, then u must know what i'm talking about.
